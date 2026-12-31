@@ -148,3 +148,5 @@ git add PROJECT_LOG.md
 git commit -m "Add project log"
 git push
 ```
+
+Inverse crime: if the generator and the twin use the same equations, recovering the parameters is easier than in real life, because the model is exactly right. From Week 6 on, I will add model mismatch, for example a generator VLP slightly different from the twin's, so a calibration that works here is not just an artifact of using the same physics for both.
